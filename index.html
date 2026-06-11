@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frameit — Exquisite Picture Frames</title>
+  <meta name="description"
+    content="Discover our collection of exquisite classic and vintage frames to elevate your visual art.">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <div class="brand-logo-wrapper">
+        <div class="logo-nested-rect">
+          <div class="inner-rect"></div>
+        </div>
+        <h1 id="main-heading">FRAME<span class="brand-accent">IT</span></h1>
+      </div>
+      <p class="subtitle">Exquisite Frame Collection</p>
+    </header>
+
+    <main class="workspace-container">
+      <aside class="control-panel">
+        <div class="panel-section">
+          <h3>Frame Customizer</h3>
+
+          <div class="control-group">
+            <label class="control-label">Upload Artwork</label>
+            <label for="image-upload" class="upload-zone">
+              <div class="upload-frame-icon">
+                <div class="inner-icon-box">
+                  <svg class="upload-arrow-svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="17 8 12 3 7 8" />
+                    <line x1="12" y1="3" x2="12" y2="15" />
+                  </svg>
+                </div>
+              </div>
+              <span class="upload-title">Upload Your Picture</span>
+              <span class="upload-subtitle">Drag & Drop or Browse Files</span>
+              <input type="file" id="image-upload" accept="image/*" style="display: none;" />
+            </label>
+          </div>
+        </div>
+
+        <!-- Choose Frame Section -->
+        <div class="panel-section">
+          <h3>Choose Frame</h3>
+
+          <div class="frame-card-grid" id="frame-style-selector">
+
+            <div class="frame-card active" data-value="classic-wood" id="card-classic-wood" title="Classic Dark Wood">
+              <div class="frame-card-thumb">
+                <img src="assets/classic_wood_frame.png" alt="Classic Dark Wood" />
+              </div>
+              <span class="frame-card-label">Classic Wood</span>
+              <span class="frame-card-check">
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+            </div>
+
+            <div class="frame-card" data-value="vintage-gold" id="card-vintage-gold" title="Vintage Ornate Gold">
+              <div class="frame-card-thumb">
+                <img src="assets/vintage_ornate_frame.png" alt="Vintage Ornate Gold" />
+              </div>
+              <span class="frame-card-label">Vintage Gold</span>
+              <span class="frame-card-check">
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+            </div>
+
+            <div class="frame-card" data-value="modern-black" id="card-modern-black" title="Modern Minimalist Black">
+              <div class="frame-card-thumb">
+                <img src="assets/modern_black_frame.png" alt="Modern Minimalist Black" />
+              </div>
+              <span class="frame-card-label">Modern Black</span>
+              <span class="frame-card-check">
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Frame Adjustments -->
+        <div class="panel-section">
+          <h3>Adjustments</h3>
+
+          <div class="control-group">
+            <label class="control-label">Zoom In</label>
+            <div class="luxury-slider-wrapper">
+              <span class="slider-icon slider-icon-min">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                  stroke-linecap="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+              </span>
+              <div class="slider-track-wrapper">
+                <input type="range" min="10" max="80" value="40" class="control-slider luxury-slider" id="mat-width">
+              </div>
+              <span class="slider-icon slider-icon-max">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                  stroke-linecap="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                </svg>
+              </span>
+              <span class="range-val luxury-range-val" id="mat-width-val">40px</span>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label">Frame Thickness</label>
+            <div class="luxury-slider-wrapper">
+              <span class="slider-icon slider-icon-min">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                  stroke-linecap="round">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
+              </span>
+              <div class="slider-track-wrapper">
+                <input type="range" min="10" max="60" value="30" class="control-slider luxury-slider"
+                  id="frame-thickness">
+              </div>
+              <span class="slider-icon slider-icon-max">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                  stroke-linecap="round">
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
+              </span>
+              <span class="range-val luxury-range-val" id="frame-thickness-val">30px</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Guide Section -->
+        <div class="panel-section guide-section">
+          <h3>Interactive Guide</h3>
+          <div class="guide-box">
+            <div class="guide-item">
+              <span class="guide-icon">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M12 8l-4 4 8 0-4-4zM12 16l-4-4 8 0-4 4z"></path>
+                </svg>
+              </span>
+              <span class="guide-text">Scroll over canvas to zoom in/out</span>
+            </div>
+            <div class="guide-item">
+              <span class="guide-icon">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="5 9 2 12 5 15"></polyline>
+                  <polyline points="9 5 12 2 15 5"></polyline>
+                  <polyline points="15 19 12 22 9 19"></polyline>
+                  <polyline points="19 9 22 12 19 15"></polyline>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <line x1="12" y1="2" x2="12" y2="22"></line>
+                </svg>
+              </span>
+              <span class="guide-text">Drag to reposition your photo</span>
+            </div>
+            <div class="guide-item">
+              <span class="guide-icon">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67" />
+                </svg>
+              </span>
+              <span class="guide-text">Double-click to reset position</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Export Section -->
+        <div class="panel-section export-section">
+          <h3>Export</h3>
+
+          <div class="export-mid-panel">
+            <div class="control-group">
+              <label class="control-label">Export Format</label>
+              <div class="format-selector" id="format-selector">
+                <button class="format-btn active" data-format="PNG">PNG</button>
+                <button class="format-btn" data-format="JPG">JPG</button>
+                <button class="format-btn" data-format="WEBP">WEBP</button>
+                <button class="format-btn" data-format="TIFF">TIFF</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label class="control-label">Export Quality</label>
+              <div class="luxury-slider-wrapper">
+                <span class="slider-icon slider-icon-min">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round">
+                    <circle cx="12" cy="12" r="4" />
+                  </svg>
+                </span>
+                <div class="slider-track-wrapper">
+                  <input type="range" min="10" max="100" value="90" class="control-slider luxury-slider"
+                    id="export-quality">
+                </div>
+                <span class="slider-icon slider-icon-max">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round">
+                    <circle cx="12" cy="12" r="8" />
+                    <circle cx="12" cy="12" r="3" />
+                  </svg>
+                </span>
+                <span class="range-val luxury-range-val" id="export-quality-val">90%</span>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label class="control-label">Output Size</label>
+              <div class="output-size-grid">
+                <div class="size-field">
+                  <span class="size-field-label">W</span>
+                  <input type="number" class="size-input" id="output-width" value="2400" min="100" max="8000" />
+                  <span class="size-field-unit">px</span>
+                </div>
+                <div class="size-link-icon">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round">
+                    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+                  </svg>
+                </div>
+                <div class="size-field">
+                  <span class="size-field-label">H</span>
+                  <input type="number" class="size-input" id="output-height" value="2400" min="100" max="8000" />
+                  <span class="size-field-unit">px</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label class="control-label">Estimated File Size</label>
+              <div class="estimated-size-bar">
+                <div class="est-size-header">
+                  <span class="est-size-label" id="est-size-label">≈ 4.2 MB</span>
+                  <span class="est-size-format" id="est-size-format">PNG · Lossless</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" id="export-progress" style="width: 72%"></div>
+                  <div class="progress-glow"></div>
+                </div>
+                <div class="progress-markers">
+                  <span>0</span>
+                  <span>2 MB</span>
+                  <span>4 MB</span>
+                  <span>6 MB+</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button class="export-btn" id="export-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span>Export Artwork</span>
+          </button>
+        </div>
+      </aside>
+
+      <section class="preview-panel">
+        <div class="preview-canvas-wrapper">
+          <div class="frame-preview-outer classic-wood" id="preview-outer">
+            <div class="frame-preview-mat" id="preview-mat">
+              <div class="frame-preview-inner" id="preview-inner">
+                <img id="preview-image" src="assets/default_artwork.png" alt="Artwork Preview" style="display: block;" />
+                <div class="placeholder-art" id="preview-placeholder" style="display: none;">
+                  <span class="placeholder-icon">✦</span>
+                  <p>No Artwork Uploaded</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
