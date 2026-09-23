@@ -2,6 +2,10 @@
 
 A modern and interactive web application that allows users to upload their photos, choose different frame styles, customize the photo position and zoom, and export the final artwork in different image formats.
 
+
+![Website-demo](assets/website_demo.png)
+
+
 🔗 **Live Demo:** https://wazida-in-code.github.io/Photo-Frame-Adder/
 
 ---
